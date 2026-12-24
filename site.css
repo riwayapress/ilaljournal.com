@@ -46,6 +46,7 @@ nav.main .btn{margin-block:6px}
 .facts ul{list-style:none;margin-block:0;padding-block:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .facts li{padding:16px;border-inline-start:1px solid var(--line)}
 .facts li:first-child{border-inline-start:0;padding-inline-start:0}
+@media (max-width:881px){.facts li{border:0;padding-inline:0 16px}}
 .facts b{display:block;font-size:13px;color:var(--slate);font-weight:500}
 .facts span{font-weight:600}
 
@@ -85,7 +86,7 @@ footer img{width:200px;height:auto}
 footer a{color:var(--signal)}
 footer address{font-style:normal}
 footer h4{color:#fff;margin:0 0 6px;font-size:15px}
-.legal{border-top:1px solid #22405c;font-size:13px;padding-block:14px;text-align:center}
+.legal{border-top:1px solid #22405c;font-size:13px;padding:14px 16px;text-align:center}
 @media (prefers-reduced-motion:no-preference){a,.btn{transition:background-color .15s,color .15s}}
 
 /* inner pages */
@@ -102,6 +103,7 @@ footer h4{color:#fff;margin:0 0 6px;font-size:15px}
 .table-wrap{overflow-x:auto;margin:12px 0}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:10px 12px;text-align:start;vertical-align:top}
+@media (max-width:480px){table{font-size:14px}th,td{padding:8px 6px}}
 th{background:var(--mist);font-weight:600}
 .note{background:var(--mist);border-inline-start:4px solid var(--teal);padding:12px 16px;border-radius:4px;margin:16px 0}
 .note p{margin:0}
